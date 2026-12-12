@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>VERIFIED / designer resale, made clearer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="announcement"><span class="pulse"></span> Real listings. Clearer choices. <span class="announcement-link">Built for the moment before you buy ↗</span></div>
+  <header class="site-header">
+    <a class="brand" href="#top" aria-label="Verified home"><span class="brand-mark">V</span><span>VERIFIED<span class="brand-dot">.</span></span></a>
+    <nav class="main-nav" aria-label="Main navigation"><a class="active" href="#discover">Discover</a><a href="#how">How it works</a><a href="#journal">Journal</a></nav>
+    <div class="header-actions"><button class="ghost-button" id="sellButton">Sell a piece <span>↗</span></button><button class="icon-button" aria-label="Open menu" id="menuButton">☰</button></div>
+  </header>
+  <main id="top">
+    <section class="hero" id="discover">
+      <div class="hero-copy"><div class="eyebrow"><span class="eyebrow-line"></span> MULTI-MARKETPLACE SEARCH</div><h1>The shortest path from <em>wanted</em> to yours.</h1><p class="hero-sub">Search with specifics. See the actual item, price, condition, and source before you spend time opening tabs.</p><div class="hero-proof"><span class="proof-dot"></span><span>Item-level links</span><span class="proof-divider"></span><span>Seller photos</span><span class="proof-divider"></span><span>Clear prices</span></div></div>
+      <div class="search-wrap"><div class="search-label">DESCRIBE YOUR NEXT FIND</div><form class="search-form" id="searchForm"><span class="search-icon">⌕</span><input id="searchInput" type="search" placeholder="Try “Stüssy hoodie Shanghai”" autocomplete="off" /><button type="submit" aria-label="Search">Search <span>↗</span></button></form><div class="search-hint"><span class="spark">✦</span> The more specific you are, the better the match <span class="hint-example">City · color · fit · era</span></div><div class="source-strip"><span>SEARCHING ACROSS</span><a href="https://www.grailed.com/designers/stussy" target="_blank" rel="noreferrer">Grailed ↗</a><a href="https://www.depop.com/theme/stussy-hoodie-pullover/" target="_blank" rel="noreferrer">Depop ↗</a><a href="https://www.ebay.com/str/designerclothingresale" target="_blank" rel="noreferrer">eBay ↗</a><a href="https://www.vestiairecollective.com/search/?q=stussy%20hoodie" target="_blank" rel="noreferrer">Vestiaire ↗</a></div></div>
+      <div class="hero-visual"><div class="visual-card visual-main"><img src="https://i.ebayimg.com/images/g/ir4AAeSwp-1qMxp7/s-l140.webp" alt="Charcoal gray Stüssy hoodie listing"><span>01 / live listing</span></div><div class="visual-card visual-small"><img src="https://i.ebayimg.com/images/g/VmsAAeSwvTlplofi/s-l140.webp" alt="Blue Stüssy hoodie listing"><span>02 / live listing</span></div><div class="visual-caption"><strong>See the piece first.</strong><span>Four real item pages in the opening edit.</span></div></div>
+      <div class="hero-note"><span class="note-number">01</span><span class="note-rule"></span><span>Find your next<br>favorite thing</span><span class="note-arrow">↓</span></div>
+    </section>
+    <section class="browse-section">
+      <div class="section-heading"><div><div class="eyebrow"><span class="eyebrow-line"></span> THE OPENING EDIT</div><h2>Real pieces, ready to compare</h2></div><div class="result-count" id="resultCount">04 <span>pieces found</span></div></div>
+      <div class="content-grid">
+        <aside class="filters" aria-label="Filters">
+          <div class="filter-head"><span>FILTERS</span><button id="clearFilters">Clear all</button></div>
+          <div class="filter-block price-filter"><div class="filter-title"><span>Price range</span><span class="price-value" id="priceValue">$80 — $1,200</span></div><div class="range-wrap"><div class="range-track"></div><input type="range" min="0" max="1200" value="80" id="minPrice" aria-label="Minimum price"><input type="range" min="0" max="1200" value="1200" id="maxPrice" aria-label="Maximum price"></div><div class="range-labels"><span>$0</span><span>$1,200+</span></div></div>
+          <div class="filter-block"><div class="filter-title"><span>Category</span><span class="plus">+</span></div><div class="filter-options"><label><input type="checkbox" value="Outerwear"> <span>Outerwear</span></label><label><input type="checkbox" value="Tops"> <span>Tops</span></label><label><input type="checkbox" value="Bottoms"> <span>Bottoms</span></label><label><input type="checkbox" value="Accessories"> <span>Accessories</span></label></div></div>
+          <div class="filter-block"><div class="filter-title"><span>Condition</span><span class="plus">+</span></div><div class="filter-options"><label><input type="checkbox" value="Like new"> <span>Like new</span></label><label><input type="checkbox" value="Excellent"> <span>Excellent</span></label></div></div>
+          <div class="filter-note"><span class="tiny-check">↗</span><span>Open an item page to review the seller’s full details.</span></div>
+        </aside>
+        <div class="results-area"><div class="results-toolbar"><div class="mobile-filter-button" id="mobileFilter">☷ Filters</div><div class="sort-label">SORT BY <select id="sortSelect"><option value="featured">Featured</option><option value="low">Price: low to high</option><option value="high">Price: high to low</option></select></div></div><div class="product-grid" id="productGrid"></div><div class="load-more"><button id="loadMore">Refresh results <span>↻</span></button><span>Showing <strong id="showingCount">04</strong> matched listings</span></div></div>
+      </div>
+    </section>
+    <section class="trust-section" id="how"><div class="trust-intro"><div class="eyebrow"><span class="eyebrow-line"></span> THE COMPARISON PROMISE</div><h2>See the item,<br><em>know the price.</em></h2><p>We make the details easier to compare before you leave the site.</p><a href="#how" class="text-link">How it works <span>↗</span></a></div><div class="trust-steps"><div class="trust-step"><span class="step-num">01</span><div class="step-icon">◌</div><h3>Source details</h3><p>See the title, price, condition, and source before you open a listing.</p></div><div class="trust-step"><span class="step-num">02</span><div class="step-icon">▱</div><h3>Listing context</h3><p>Photos and item details stay beside the price for a faster comparison.</p></div><div class="trust-step"><span class="step-num">03</span><div class="step-icon">↗</div><h3>Direct item pages</h3><p>Open the exact product page when a listing matches what you want.</p></div></div></section>
+    <section class="newsletter" id="journal"><div><div class="eyebrow"><span class="eyebrow-line"></span> FROM THE JOURNAL</div><h2>Good finds, delivered.</h2><p>New drops, authentication notes, and the occasional rabbit hole. No noise.</p></div><form class="email-form" id="emailForm"><input type="email" placeholder="Your email address" required><button type="submit">Join the list <span>↗</span></button></form></section>
+  </main>
+  <footer class="site-footer"><a class="brand" href="#top"><span class="brand-mark">V</span><span>VERIFIED<span class="brand-dot">.</span></span></a><span>Secondhand, with standards.</span><div><a href="#how">About</a><a href="#journal">Journal</a><a href="mailto:hello@verified.example">Contact</a></div></footer>
+  <div class="toast" id="toast" role="status"></div>
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,5 @@
+{
+  "name": "designer-clothing-finder",
+  "private": true,
+  "main": "api/site.js"
+}
